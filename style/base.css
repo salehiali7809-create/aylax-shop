@@ -1,0 +1,145 @@
+/* =================================
+   BASE
+================================= */
+
+:root {
+  /* Background */
+  --bg: #020617;
+  --surface: #08172e;
+  --surface-light: #0d2342;
+
+  /* Primary Colors */
+  --primary: #087bff;
+  --primary-dark: #075bdb;
+  --primary-light: #38bdf8;
+
+  /* Text Colors */
+  --text: #d5e8ff;
+  --text-light: #a8b8cc;
+
+  /* Status Colors */
+  --success: #22c55e;
+  --danger: #ef4444;
+
+  /* Border & Shadow */
+  --border: #18385e;
+  --shadow: 0 8px 30px rgba(0, 91, 219, 0.18);
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Layout */
+  --container-width: 1400px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  /* Transition */
+  --transition: 0.3s ease;
+}
+
+/* =================================
+   RESET
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* =================================
+   FONTS
+================================= */
+
+@font-face {
+  font-family: "Estedad";
+  src: url("../fonts/Estedad-master/Estedad-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* =================================
+   BODY
+================================= */
+
+body {
+  font-family: "Estedad", Tahoma, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  direction: rtl;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+/* =================================
+   GLOBAL ELEMENTS
+================================= */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =================================
+   SHARED CONTAINER
+================================= */
+
+.container {
+  width: 92%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+}
+
+/* =================================
+   SHARED SECTION HEADING
+================================= */
+
+.section-heading {
+  margin-bottom: var(--space-5);
+}
+
+.section-heading span {
+  color: var(--primary-light);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.section-heading h2 {
+  font-size: 28px;
+  margin-top: var(--space-2);
+}
+
+.section-heading p {
+  color: var(--text-light);
+  margin-top: var(--space-2);
+}

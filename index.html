@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <!-- Basic SEO -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>AYLAX SHOP | خرید آنلاین محصولات باکیفیت</title>
+
+    <meta
+      name="description"
+      content="در فروشگاه اینترنتی AYLAX محصولات متنوع، باکیفیت و کاربردی را با تجربه خرید آسان و مطمئن پیدا کنید." />
+
+    <meta
+      name="keywords"
+      content="فروشگاه اینترنتی, خرید آنلاین, محصولات, AYLAX SHOP" />
+
+    <meta name="author" content="AYLAX SHOP" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#020617" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:site_name" content="AYLAX SHOP" />
+    <meta property="og:title" content="AYLAX SHOP | فروشگاه اینترنتی" />
+    <meta
+      property="og:description"
+      content="تجربه خرید آسان، سریع و مطمئن با AYLAX SHOP" />
+    <meta property="og:image" content="./assets/images/og-cover.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AYLAX SHOP | فروشگاه اینترنتی" />
+    <meta
+      name="twitter:description"
+      content="خرید آنلاین محصولات باکیفیت از AYLAX SHOP" />
+    <meta property="og:image:alt" content="فروشگاه اینترنتی AYLAX SHOP" />
+    <meta name="twitter:image" content="./assets/images/og-cover.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/images/favicon.png" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style/main.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="header" id="header">
+      <div class="container">
+        <!-- Logo -->
+        <a href="./index.html" class="logo" id="logo">
+          <span class="logo-icon">✦</span>
+          <span>AYLAX</span>
+        </a>
+
+        <!-- Mobile Menu -->
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="باز کردن منو"
+          aria-expanded="false"
+          aria-controls="navbar">
+          ☰
+        </button>
+
+        <!-- Navigation -->
+        <nav class="navbar" id="navbar" aria-label="منوی اصلی">
+          <a href="#home" class="active">خانه</a>
+          <a href="#categories">دسته‌بندی‌ها</a>
+          <a href="#products">محصولات</a>
+          <a href="./admin.html" id="adminNavLink" hidden> مدیریت فروشگاه </a>
+          <a href="#about">درباره ما</a>
+          <a href="#contact">تماس با ما</a>
+        </nav>
+
+        <!-- Header Search -->
+        <form class="header-search" role="search" id="headerSearch">
+          <input
+            type="search"
+            id="headerSearchInput"
+            placeholder="جست‌وجوی محصولات..."
+            aria-label="جست‌وجوی محصولات" />
+
+          <button type="submit" aria-label="جست‌وجو">🔍</button>
+        </form>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <a href="#" id="loginButton"> ورود / ثبت‌نام </a>
+
+          <!-- Wishlist -->
+          <button
+            type="button"
+            id="wishlistButton"
+            class="wishlist-header-button"
+            aria-label="مشاهده علاقه‌مندی‌ها">
+            ♥
+            <span>علاقه‌مندی‌ها</span>
+            <span id="wishlistCount">0</span>
+          </button>
+
+          <!-- Shopping Cart -->
+          <button type="button" id="cartButton" aria-label="مشاهده سبد خرید">
+            🛒
+            <span>سبد خرید</span>
+            <span id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main id="main">
+      <!-- HERO / BANNER -->
+
+      <section class="hero" id="home">
+        <div class="hero-poster">
+          <img
+            src="./assets/images/hero-banner.jpg"
+            alt="پوستر فروشگاه اینترنتی AYLAX" />
+        </div>
+      </section>
+
+      <!-- ================= CATEGORIES ================= -->
+
+      <section class="categories" id="categories">
+        <div class="container">
+          <div class="section-heading">
+            <span>دسته‌بندی فروشگاه</span>
+
+            <h2>محصولات را بر اساس دسته‌بندی پیدا کن</h2>
+          </div>
+
+          <div class="category-list">
+            <a href="#products" class="category-card" data-category="digital">
+              <img
+                src="./assets/images/category-digital.jpg"
+                alt="محصولات دیجیتال"
+                loading="lazy" />
+
+              <h3>کالای دیجیتال</h3>
+            </a>
+
+            <a href="#products" class="category-card" data-category="fashion">
+              <img
+                src="./assets/images/category-fashion.jpg"
+                alt="پوشاک و مد"
+                loading="lazy" />
+
+              <h3>پوشاک و مد</h3>
+            </a>
+
+            <a href="#products" class="category-card" data-category="home">
+              <img
+                src="./assets/images/category-home.jpg"
+                alt="خانه و آشپزخانه"
+                loading="lazy" />
+
+              <h3>خانه و آشپزخانه</h3>
+            </a>
+
+            <a
+              href="#products"
+              class="category-card"
+              data-category="accessories">
+              <img
+                src="./assets/images/category-accessories.jpg"
+                alt="لوازم جانبی"
+                loading="lazy" />
+
+              <h3>لوازم جانبی</h3>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FEATURED PRODUCTS ================= -->
+
+      <section class="products featured-products" id="products">
+        <div class="container">
+          <div class="section-heading">
+            <span>منتخب فروشگاه</span>
+
+            <h2>محصولات ویژه</h2>
+
+            <p>محصولات منتخب و پرطرفدار AYLAX</p>
+          </div>
+
+          <!-- Product Filters -->
+
+          <div class="product-toolbar">
+            <input
+              type="search"
+              id="productSearch"
+              placeholder="نام محصول را وارد کنید..."
+              aria-label="جست‌وجوی محصول" />
+
+            <select id="categoryFilter" aria-label="فیلتر دسته‌بندی">
+              <option value="all">همه دسته‌ها</option>
+              <option value="digital">کالای دیجیتال</option>
+              <option value="fashion">پوشاک و مد</option>
+              <option value="home">خانه و آشپزخانه</option>
+              <option value="accessories">لوازم جانبی</option>
+            </select>
+
+            <select id="sortProducts" aria-label="مرتب‌سازی محصولات">
+              <option value="default">مرتب‌سازی پیش‌فرض</option>
+
+              <option value="price-low">ارزان‌ترین</option>
+
+              <option value="price-high">گران‌ترین</option>
+
+              <option value="newest">جدیدترین</option>
+            </select>
+          </div>
+
+          <!-- Product Grid -->
+
+          <div class="product-list" id="productList">
+            <!-- Products rendered by JavaScript -->
+          </div>
+
+          <p class="product-empty" id="productEmpty" hidden>محصولی پیدا نشد.</p>
+        </div>
+      </section>
+
+      <!-- ================= PROMO BANNER ================= -->
+
+      <section class="promo-banner" id="promoBanner">
+        <div class="container">
+          <div class="promo-content">
+            <span>فرصت خرید ویژه</span>
+
+            <h2>خرید بهتر با پیشنهادهای ویژه</h2>
+
+            <p>محصولات منتخب را با تخفیف‌های جذاب ببین.</p>
+
+            <a href="#products"> مشاهده پیشنهادها </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= NEW ARRIVALS ================= -->
+
+      <section class="products new-products" id="newProducts">
+        <div class="container">
+          <div class="section-heading">
+            <span>تازه‌های فروشگاه</span>
+
+            <h2>جدیدترین محصولات</h2>
+          </div>
+
+          <div class="product-list" id="newProductList">
+            <!-- New products rendered by JavaScript -->
+          </div>
+        </div>
+      </section>
+      <!-- ================= ABOUT ================= -->
+
+      <section class="about" id="about">
+        <div class="container">
+          <div class="about-content">
+            <h2>درباره AYLAX SHOP</h2>
+
+            <p>
+              AYLAX یک فروشگاه اینترنتی با هدف ارائه محصولات متنوع و ایجاد تجربه
+              خرید ساده، سریع و مطمئن است.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= BENEFITS ================= -->
+
+      <section class="benefits" id="benefits">
+        <div class="container">
+          <div class="benefit-item">
+            <h3>ارسال سریع</h3>
+
+            <p>ارسال سفارش‌ها در سریع‌ترین زمان ممکن</p>
+          </div>
+
+          <div class="benefit-item">
+            <h3>خرید آسان</h3>
+
+            <p>فرایند خرید ساده و قابل استفاده</p>
+          </div>
+
+          <div class="benefit-item">
+            <h3>پشتیبانی</h3>
+
+            <p>پاسخ‌گویی به سوالات مشتریان</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= NEWSLETTER ================= -->
+
+      <section class="newsletter" id="newsletter">
+        <div class="container">
+          <h2>عضویت در خبرنامه</h2>
+
+          <p>از محصولات جدید و پیشنهادهای ویژه باخبر شو.</p>
+
+          <form id="newsletterForm">
+            <input
+              type="email"
+              id="newsletterEmail"
+              placeholder="آدرس ایمیل شما"
+              aria-label="آدرس ایمیل"
+              required />
+
+            <button type="submit">عضویت</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h2>AYLAX</h2>
+
+            <p>تجربه خرید آسان و مطمئن.</p>
+          </div>
+
+          <div class="footer-links">
+            <h3>دسترسی سریع</h3>
+
+            <a href="#home">خانه</a>
+            <a href="#products">محصولات</a>
+            <a href="./admin.html" id="adminFooterLink" hidden> پنل مدیریت </a>
+            <a href="#about">درباره ما</a>
+          </div>
+
+          <div class="footer-contact">
+            <h3>ارتباط با ما</h3>
+
+            <a href="mailto:info@example.com"> ایمیل فروشگاه </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© تمامی حقوق برای AYLAX SHOP محفوظ است.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- AUTH MODAL -->
+    <div class="auth-overlay" id="authOverlay">
+      <div class="auth-modal" id="authModal">
+        <button class="auth-close" id="authClose" type="button">&times;</button>
+
+        <!-- BRAND -->
+        <div class="auth-brand">
+          <h2>AYLAX</h2>
+          <span>SHOP</span>
+          <p>به دنیای خرید متفاوت خوش آمدید</p>
+        </div>
+
+        <!-- TABS -->
+        <div class="auth-tabs">
+          <button class="auth-tab active" id="loginTab" type="button">
+            ورود
+          </button>
+
+          <button class="auth-tab" id="registerTab" type="button">
+            ثبت‌نام
+          </button>
+
+          <span class="auth-tab-indicator" id="authIndicator"></span>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form class="auth-form active" id="loginForm">
+          <h3>خوش برگشتی!</h3>
+          <p class="auth-description">وارد حساب کاربری خود شوید.</p>
+          <div class="demo-login-info">
+            <strong>حساب مدیر نمایشی</strong>
+            <p>ایمیل: admin@aylax.shop</p>
+            <p>رمز عبور: Aylax@2026</p>
+          </div>
+
+          <div class="auth-input-group">
+            <label for="loginIdentity">ایمیل یا شماره موبایل</label>
+
+            <input
+              type="text"
+              id="loginIdentity"
+              placeholder="ایمیل یا شماره موبایل"
+              required />
+          </div>
+
+          <div class="auth-input-group">
+            <label for="loginPassword">رمز عبور</label>
+
+            <input
+              type="password"
+              id="loginPassword"
+              placeholder="رمز عبور خود را وارد کنید"
+              required
+              minlength="6" />
+          </div>
+
+          <div class="auth-options">
+            <label>
+              <input type="checkbox" id="rememberMe" />
+              مرا به خاطر بسپار
+            </label>
+
+            <a href="#" id="forgotPassword"> فراموشی رمز؟ </a>
+          </div>
+
+          <button class="auth-submit" type="submit">ورود به حساب</button>
+
+          <p class="auth-message" id="loginMessage"></p>
+        </form>
+
+        <!-- REGISTER FORM -->
+        <form class="auth-form" id="registerForm">
+          <h3>ایجاد حساب کاربری</h3>
+
+          <p class="auth-description">به خانواده AYLAX بپیوندید.</p>
+
+          <div class="auth-input-group">
+            <label for="registerName">نام و نام خانوادگی</label>
+
+            <input
+              type="text"
+              id="registerName"
+              placeholder="نام کامل شما"
+              required />
+          </div>
+
+          <div class="auth-input-group">
+            <label for="registerEmail">ایمیل</label>
+
+            <input
+              type="email"
+              id="registerEmail"
+              placeholder="example@email.com"
+              required />
+          </div>
+
+          <div class="auth-input-group">
+            <label for="registerPhone">شماره موبایل</label>
+
+            <input
+              type="tel"
+              id="registerPhone"
+              placeholder="09xxxxxxxxx"
+              required
+              pattern="09[0-9]{9}" />
+          </div>
+
+          <div class="auth-input-group">
+            <label for="registerPassword">رمز عبور</label>
+
+            <input
+              type="password"
+              id="registerPassword"
+              placeholder="حداقل ۶ کاراکتر"
+              required
+              minlength="6" />
+          </div>
+
+          <button class="auth-submit" type="submit">ساخت حساب کاربری</button>
+
+          <p class="auth-message" id="registerMessage"></p>
+        </form>
+
+        <div class="auth-footer">
+          <span>تجربه خرید متفاوت با</span>
+          <strong>AYLAX SHOP</strong>
+        </div>
+      </div>
+    </div>
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>
